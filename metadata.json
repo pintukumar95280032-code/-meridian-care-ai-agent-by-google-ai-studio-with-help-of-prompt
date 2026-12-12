@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Care",
+  "description": "Autonomous healthcare assistant AI agent integrating WhatsApp, Email, CRM, and Appointment Scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
